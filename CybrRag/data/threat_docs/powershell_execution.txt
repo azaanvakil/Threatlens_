@@ -1,0 +1,5 @@
+Title: Obfuscated PowerShell Execution & Living-off-the-Land
+Severity: HIGH
+Tags: PowerShell, Execution, Defense Evasion, T1059.001
+Description:
+Threat actors leverage PowerShell to execute in-memory shellcode, download remote payloads, and evade disk-based antivirus detection. Common indicators include Base64 encoded commands (-enc), bypass flags (-ExecutionPolicy Bypass -NoProfile -WindowStyle Hidden), and dynamic API resolution. Defenders should enable PowerShell Script Block Logging (Event ID 4104), Module Logging, and enforce Constrained Language Mode (CLM).

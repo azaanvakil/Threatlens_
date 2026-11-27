@@ -1,0 +1,5 @@
+Title: Brute Force & Password Spraying Campaign
+Severity: HIGH
+Tags: Brute Force, Credential Access, T1110, Initial Access
+Description:
+Adversaries execute automated password guessing or distributed password spraying across enterprise endpoints, RDP, and SSH services. Once initial access is achieved, attackers frequently transition into privilege escalation, persistence via scheduled tasks, or deploy secondary stage payloads. Mitigations include account lockout policies, multi-factor authentication (MFA), and rate limiting.
